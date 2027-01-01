@@ -1,7 +1,7 @@
 {
-    "update_time": "2026-12-31 17:23:05",
+    "update_time": "2027-01-01 15:31:42",
     "scan_count": 1925,
-    "count": 88,
+    "count": 87,
     "stocks": [
         {
             "code": "1229",
@@ -13,9 +13,9 @@
             "change_percent": 0.11,
             "osc": 0.1986,
             "osc_prev": 0.1863,
-            "today_volume": 4293766,
+            "today_volume": 4228853,
             "prev_volume": 2476594,
-            "volume_ratio": 1.73
+            "volume_ratio": 1.71
         },
         {
             "code": "1231",
@@ -27,9 +27,9 @@
             "change_percent": 0.83,
             "osc": 0.3254,
             "osc_prev": 0.3226,
-            "today_volume": 146060,
+            "today_volume": 136274,
             "prev_volume": 74397,
-            "volume_ratio": 1.96
+            "volume_ratio": 1.83
         },
         {
             "code": "1259",
@@ -41,9 +41,9 @@
             "change_percent": 2.28,
             "osc": 0.1743,
             "osc_prev": 0.0672,
-            "today_volume": 99967,
+            "today_volume": 98033,
             "prev_volume": 33000,
-            "volume_ratio": 3.03
+            "volume_ratio": 2.97
         },
         {
             "code": "1418",
@@ -55,7 +55,7 @@
             "change_percent": 1.13,
             "osc": 0.0355,
             "osc_prev": 0.0268,
-            "today_volume": 53016,
+            "today_volume": 53000,
             "prev_volume": 31000,
             "volume_ratio": 1.71
         },
@@ -69,9 +69,9 @@
             "change_percent": 3.82,
             "osc": 0.2327,
             "osc_prev": 0.1337,
-            "today_volume": 185699,
+            "today_volume": 183499,
             "prev_volume": 47321,
-            "volume_ratio": 3.92
+            "volume_ratio": 3.88
         },
         {
             "code": "1445",
@@ -83,9 +83,9 @@
             "change_percent": 2.44,
             "osc": 0.0219,
             "osc_prev": 0.0095,
-            "today_volume": 27536,
+            "today_volume": 27000,
             "prev_volume": 15030,
-            "volume_ratio": 1.83
+            "volume_ratio": 1.8
         },
         {
             "code": "1460",
@@ -97,9 +97,9 @@
             "change_percent": 2.48,
             "osc": 0.0132,
             "osc_prev": -0.0027,
-            "today_volume": 594859,
+            "today_volume": 599000,
             "prev_volume": 260180,
-            "volume_ratio": 2.29
+            "volume_ratio": 2.3
         },
         {
             "code": "1476",
@@ -111,9 +111,9 @@
             "change_percent": 3.6,
             "osc": -2.6909,
             "osc_prev": -3.4319,
-            "today_volume": 2678866,
+            "today_volume": 2663163,
             "prev_volume": 639180,
-            "volume_ratio": 4.19
+            "volume_ratio": 4.17
         },
         {
             "code": "1537",
@@ -125,9 +125,9 @@
             "change_percent": 1.33,
             "osc": 0.2645,
             "osc_prev": 0.2108,
-            "today_volume": 101505,
+            "today_volume": 100000,
             "prev_volume": 19564,
-            "volume_ratio": 5.19
+            "volume_ratio": 5.11
         },
         {
             "code": "1584",
@@ -139,7 +139,7 @@
             "change_percent": 2.5,
             "osc": 0.1155,
             "osc_prev": 0.0977,
-            "today_volume": 1057706,
+            "today_volume": 1058356,
             "prev_volume": 221000,
             "volume_ratio": 4.79
         },
@@ -153,7 +153,7 @@
             "change_percent": 6.15,
             "osc": 0.0474,
             "osc_prev": 0.0157,
-            "today_volume": 387441,
+            "today_volume": 387748,
             "prev_volume": 90183,
             "volume_ratio": 4.3
         },
@@ -167,9 +167,9 @@
             "change_percent": 0.49,
             "osc": 0.0787,
             "osc_prev": 0.0769,
-            "today_volume": 156499,
+            "today_volume": 155366,
             "prev_volume": 67273,
-            "volume_ratio": 2.33
+            "volume_ratio": 2.31
         },
         {
             "code": "1614",
@@ -181,9 +181,9 @@
             "change_percent": 0.66,
             "osc": 0.0373,
             "osc_prev": 0.0197,
-            "today_volume": 3329,
+            "today_volume": 3000,
             "prev_volume": 1000,
-            "volume_ratio": 3.33
+            "volume_ratio": 3.0
         },
         {
             "code": "1735",
@@ -195,9 +195,9 @@
             "change_percent": 1.83,
             "osc": 0.0891,
             "osc_prev": 0.0811,
-            "today_volume": 31314,
+            "today_volume": 31032,
             "prev_volume": 9032,
-            "volume_ratio": 3.47
+            "volume_ratio": 3.44
         },
         {
             "code": "1796",
@@ -209,7 +209,7 @@
             "change_percent": 1.33,
             "osc": 0.2244,
             "osc_prev": 0.2039,
-            "today_volume": 4001,
+            "today_volume": 4000,
             "prev_volume": 1000,
             "volume_ratio": 4.0
         },
@@ -223,9 +223,9 @@
             "change_percent": 1.83,
             "osc": 0.19,
             "osc_prev": 0.1698,
-            "today_volume": 92038,
+            "today_volume": 92011,
             "prev_volume": 9079,
-            "volume_ratio": 10.14
+            "volume_ratio": 10.13
         },
         {
             "code": "2063",
@@ -237,9 +237,9 @@
             "change_percent": 0.99,
             "osc": -0.0379,
             "osc_prev": -0.066,
-            "today_volume": 68470,
+            "today_volume": 67401,
             "prev_volume": 3090,
-            "volume_ratio": 22.16
+            "volume_ratio": 21.81
         },
         {
             "code": "2321",
@@ -251,9 +251,9 @@
             "change_percent": 9.64,
             "osc": 1.0033,
             "osc_prev": 0.6047,
-            "today_volume": 43835,
+            "today_volume": 41970,
             "prev_volume": 20109,
-            "volume_ratio": 2.18
+            "volume_ratio": 2.09
         },
         {
             "code": "2355",
@@ -265,9 +265,9 @@
             "change_percent": 2.43,
             "osc": -0.7702,
             "osc_prev": -0.9956,
-            "today_volume": 20099766,
+            "today_volume": 19999270,
             "prev_volume": 9063213,
-            "volume_ratio": 2.22
+            "volume_ratio": 2.21
         },
         {
             "code": "2415",
@@ -279,9 +279,9 @@
             "change_percent": 0.73,
             "osc": 0.1061,
             "osc_prev": 0.0974,
-            "today_volume": 84481,
+            "today_volume": 83000,
             "prev_volume": 19049,
-            "volume_ratio": 4.43
+            "volume_ratio": 4.36
         },
         {
             "code": "2429",
@@ -293,9 +293,9 @@
             "change_percent": 4.09,
             "osc": 0.227,
             "osc_prev": 0.1835,
-            "today_volume": 157529,
+            "today_volume": 155035,
             "prev_volume": 69049,
-            "volume_ratio": 2.28
+            "volume_ratio": 2.25
         },
         {
             "code": "2450",
@@ -307,9 +307,9 @@
             "change_percent": 0.37,
             "osc": 0.0596,
             "osc_prev": 0.0523,
-            "today_volume": 30814,
+            "today_volume": 30000,
             "prev_volume": 3000,
-            "volume_ratio": 10.27
+            "volume_ratio": 10.0
         },
         {
             "code": "2465",
@@ -321,9 +321,9 @@
             "change_percent": 4.01,
             "osc": -0.5941,
             "osc_prev": -1.0166,
-            "today_volume": 3822890,
+            "today_volume": 3794211,
             "prev_volume": 1995691,
-            "volume_ratio": 1.92
+            "volume_ratio": 1.9
         },
         {
             "code": "2480",
@@ -335,9 +335,9 @@
             "change_percent": 9.89,
             "osc": 5.0673,
             "osc_prev": 2.8852,
-            "today_volume": 16467523,
+            "today_volume": 16317093,
             "prev_volume": 4550009,
-            "volume_ratio": 3.62
+            "volume_ratio": 3.59
         },
         {
             "code": "2506",
@@ -349,9 +349,9 @@
             "change_percent": 0.61,
             "osc": 0.0069,
             "osc_prev": 0.0024,
-            "today_volume": 220076,
+            "today_volume": 220883,
             "prev_volume": 73827,
-            "volume_ratio": 2.98
+            "volume_ratio": 2.99
         },
         {
             "code": "2520",
@@ -363,9 +363,9 @@
             "change_percent": 1.8,
             "osc": 0.1636,
             "osc_prev": 0.1124,
-            "today_volume": 744019,
+            "today_volume": 741484,
             "prev_volume": 451062,
-            "volume_ratio": 1.65
+            "volume_ratio": 1.64
         },
         {
             "code": "2545",
@@ -377,7 +377,7 @@
             "change_percent": 1.15,
             "osc": 0.1432,
             "osc_prev": 0.1173,
-            "today_volume": 171526,
+            "today_volume": 171301,
             "prev_volume": 95109,
             "volume_ratio": 1.8
         },
@@ -391,9 +391,9 @@
             "change_percent": 0.56,
             "osc": 1.6235,
             "osc_prev": 1.1498,
-            "today_volume": 23531756,
+            "today_volume": 23395710,
             "prev_volume": 12190661,
-            "volume_ratio": 1.93
+            "volume_ratio": 1.92
         },
         {
             "code": "2610",
@@ -405,7 +405,7 @@
             "change_percent": 4.49,
             "osc": 0.0183,
             "osc_prev": -0.0628,
-            "today_volume": 46603795,
+            "today_volume": 46585342,
             "prev_volume": 15432983,
             "volume_ratio": 3.02
         },
@@ -419,7 +419,7 @@
             "change_percent": 2.74,
             "osc": 0.3144,
             "osc_prev": 0.1883,
-            "today_volume": 55734579,
+            "today_volume": 55621874,
             "prev_volume": 20040103,
             "volume_ratio": 2.78
         },
@@ -433,9 +433,9 @@
             "change_percent": 3.11,
             "osc": 0.2539,
             "osc_prev": -0.1008,
-            "today_volume": 306291,
+            "today_volume": 301010,
             "prev_volume": 105010,
-            "volume_ratio": 2.92
+            "volume_ratio": 2.87
         },
         {
             "code": "3093",
@@ -447,9 +447,9 @@
             "change_percent": 2.41,
             "osc": 0.1149,
             "osc_prev": 0.0643,
-            "today_volume": 68890,
+            "today_volume": 68000,
             "prev_volume": 27000,
-            "volume_ratio": 2.55
+            "volume_ratio": 2.52
         },
         {
             "code": "3147",
@@ -461,9 +461,9 @@
             "change_percent": 5.05,
             "osc": 3.2969,
             "osc_prev": 1.8718,
-            "today_volume": 6963129,
+            "today_volume": 6904495,
             "prev_volume": 4094294,
-            "volume_ratio": 1.7
+            "volume_ratio": 1.69
         },
         {
             "code": "3491",
@@ -475,9 +475,9 @@
             "change_percent": 2.68,
             "osc": -9.9288,
             "osc_prev": -11.5547,
-            "today_volume": 1994596,
+            "today_volume": 1919257,
             "prev_volume": 1255170,
-            "volume_ratio": 1.59
+            "volume_ratio": 1.53
         },
         {
             "code": "3557",
@@ -489,9 +489,9 @@
             "change_percent": 1.75,
             "osc": 0.1472,
             "osc_prev": 0.1355,
-            "today_volume": 11337,
+            "today_volume": 11288,
             "prev_volume": 3000,
-            "volume_ratio": 3.78
+            "volume_ratio": 3.76
         },
         {
             "code": "3597",
@@ -503,7 +503,7 @@
             "change_percent": 2.39,
             "osc": 0.2079,
             "osc_prev": 0.1287,
-            "today_volume": 145342,
+            "today_volume": 145000,
             "prev_volume": 62000,
             "volume_ratio": 2.34
         },
@@ -517,9 +517,9 @@
             "change_percent": 1.83,
             "osc": 2.3341,
             "osc_prev": 1.7352,
-            "today_volume": 260454,
+            "today_volume": 257106,
             "prev_volume": 153710,
-            "volume_ratio": 1.69
+            "volume_ratio": 1.67
         },
         {
             "code": "3715",
@@ -531,9 +531,9 @@
             "change_percent": 3.81,
             "osc": -0.5555,
             "osc_prev": -1.1121,
-            "today_volume": 20757186,
+            "today_volume": 20600460,
             "prev_volume": 12728655,
-            "volume_ratio": 1.63
+            "volume_ratio": 1.62
         },
         {
             "code": "3716",
@@ -545,9 +545,9 @@
             "change_percent": 1.01,
             "osc": 0.1883,
             "osc_prev": 0.1546,
-            "today_volume": 181926,
+            "today_volume": 179051,
             "prev_volume": 100500,
-            "volume_ratio": 1.81
+            "volume_ratio": 1.78
         },
         {
             "code": "4109",
@@ -559,9 +559,9 @@
             "change_percent": 7.69,
             "osc": 0.1066,
             "osc_prev": 0.0652,
-            "today_volume": 188620,
+            "today_volume": 187046,
             "prev_volume": 44006,
-            "volume_ratio": 4.29
+            "volume_ratio": 4.25
         },
         {
             "code": "4116",
@@ -573,9 +573,9 @@
             "change_percent": 2.07,
             "osc": 0.0808,
             "osc_prev": 0.0479,
-            "today_volume": 86336,
+            "today_volume": 86003,
             "prev_volume": 19000,
-            "volume_ratio": 4.54
+            "volume_ratio": 4.53
         },
         {
             "code": "4430",
@@ -587,9 +587,9 @@
             "change_percent": 5.03,
             "osc": 0.2134,
             "osc_prev": 0.1949,
-            "today_volume": 475513,
+            "today_volume": 481365,
             "prev_volume": 112490,
-            "volume_ratio": 4.23
+            "volume_ratio": 4.28
         },
         {
             "code": "4534",
@@ -601,9 +601,9 @@
             "change_percent": 9.9,
             "osc": 0.8414,
             "osc_prev": 0.8034,
-            "today_volume": 1410964,
+            "today_volume": 1406264,
             "prev_volume": 593672,
-            "volume_ratio": 2.38
+            "volume_ratio": 2.37
         },
         {
             "code": "4568",
@@ -615,23 +615,9 @@
             "change_percent": 9.87,
             "osc": 0.4538,
             "osc_prev": 0.0752,
-            "today_volume": 195269,
+            "today_volume": 192001,
             "prev_volume": 55115,
-            "volume_ratio": 3.54
-        },
-        {
-            "code": "4609",
-            "name": "唐鋒",
-            "market": "上櫃",
-            "industry": "居家生活",
-            "close": 3.7,
-            "high": 3.61,
-            "change_percent": 5.41,
-            "osc": -0.0046,
-            "osc_prev": -0.0139,
-            "today_volume": 37000,
-            "prev_volume": 4000,
-            "volume_ratio": 9.25
+            "volume_ratio": 3.48
         },
         {
             "code": "4909",
@@ -643,9 +629,9 @@
             "change_percent": 2.1,
             "osc": 0.0929,
             "osc_prev": 0.0463,
-            "today_volume": 577176,
+            "today_volume": 572042,
             "prev_volume": 239006,
-            "volume_ratio": 2.41
+            "volume_ratio": 2.39
         },
         {
             "code": "4950",
@@ -657,9 +643,9 @@
             "change_percent": 10.0,
             "osc": 0.3492,
             "osc_prev": 0.2525,
-            "today_volume": 150818,
+            "today_volume": 144856,
             "prev_volume": 34131,
-            "volume_ratio": 4.42
+            "volume_ratio": 4.24
         },
         {
             "code": "5388",
@@ -671,9 +657,9 @@
             "change_percent": 6.67,
             "osc": 4.3589,
             "osc_prev": 4.3428,
-            "today_volume": 9778583,
+            "today_volume": 9581545,
             "prev_volume": 5512092,
-            "volume_ratio": 1.77
+            "volume_ratio": 1.74
         },
         {
             "code": "5403",
@@ -685,9 +671,9 @@
             "change_percent": 9.77,
             "osc": 1.7057,
             "osc_prev": 1.1468,
-            "today_volume": 3078400,
+            "today_volume": 3026460,
             "prev_volume": 1015270,
-            "volume_ratio": 3.03
+            "volume_ratio": 2.98
         },
         {
             "code": "5432",
@@ -699,7 +685,7 @@
             "change_percent": 7.79,
             "osc": 3.8025,
             "osc_prev": 3.3601,
-            "today_volume": 198493,
+            "today_volume": 198339,
             "prev_volume": 96000,
             "volume_ratio": 2.07
         },
@@ -713,9 +699,9 @@
             "change_percent": 2.3,
             "osc": 0.0354,
             "osc_prev": -0.0353,
-            "today_volume": 10220,
+            "today_volume": 10030,
             "prev_volume": 1011,
-            "volume_ratio": 10.11
+            "volume_ratio": 9.92
         },
         {
             "code": "5478",
@@ -727,9 +713,9 @@
             "change_percent": 1.11,
             "osc": 0.5262,
             "osc_prev": 0.4267,
-            "today_volume": 109002,
+            "today_volume": 107057,
             "prev_volume": 64073,
-            "volume_ratio": 1.7
+            "volume_ratio": 1.67
         },
         {
             "code": "5521",
@@ -741,7 +727,7 @@
             "change_percent": 3.54,
             "osc": -0.0341,
             "osc_prev": -0.067,
-            "today_volume": 2147685,
+            "today_volume": 2145092,
             "prev_volume": 569300,
             "volume_ratio": 3.77
         },
@@ -755,9 +741,9 @@
             "change_percent": 1.63,
             "osc": 0.0494,
             "osc_prev": 0.0467,
-            "today_volume": 17073,
+            "today_volume": 17000,
             "prev_volume": 2000,
-            "volume_ratio": 8.54
+            "volume_ratio": 8.5
         },
         {
             "code": "5547",
@@ -769,7 +755,7 @@
             "change_percent": 0.74,
             "osc": 0.0009,
             "osc_prev": -0.0077,
-            "today_volume": 39025,
+            "today_volume": 39000,
             "prev_volume": 14000,
             "volume_ratio": 2.79
         },
@@ -783,9 +769,9 @@
             "change_percent": 0.66,
             "osc": 0.0398,
             "osc_prev": 0.0347,
-            "today_volume": 185440,
+            "today_volume": 184075,
             "prev_volume": 81000,
-            "volume_ratio": 2.29
+            "volume_ratio": 2.27
         },
         {
             "code": "5604",
@@ -797,9 +783,9 @@
             "change_percent": 0.33,
             "osc": 0.0358,
             "osc_prev": 0.0356,
-            "today_volume": 5185,
+            "today_volume": 5001,
             "prev_volume": 3000,
-            "volume_ratio": 1.73
+            "volume_ratio": 1.67
         },
         {
             "code": "6020",
@@ -825,9 +811,9 @@
             "change_percent": 6.29,
             "osc": 11.0319,
             "osc_prev": 8.4977,
-            "today_volume": 5917617,
+            "today_volume": 5719831,
             "prev_volume": 1197144,
-            "volume_ratio": 4.94
+            "volume_ratio": 4.78
         },
         {
             "code": "6140",
@@ -839,7 +825,7 @@
             "change_percent": 2.3,
             "osc": -0.6791,
             "osc_prev": -0.947,
-            "today_volume": 19151474,
+            "today_volume": 19150534,
             "prev_volume": 12681572,
             "volume_ratio": 1.51
         },
@@ -853,9 +839,9 @@
             "change_percent": 1.45,
             "osc": 0.2267,
             "osc_prev": 0.1973,
-            "today_volume": 161888,
+            "today_volume": 159000,
             "prev_volume": 84750,
-            "volume_ratio": 1.91
+            "volume_ratio": 1.88
         },
         {
             "code": "6227",
@@ -867,9 +853,9 @@
             "change_percent": 1.86,
             "osc": 0.8235,
             "osc_prev": 0.787,
-            "today_volume": 157370,
+            "today_volume": 155000,
             "prev_volume": 72033,
-            "volume_ratio": 2.18
+            "volume_ratio": 2.15
         },
         {
             "code": "6229",
@@ -881,7 +867,7 @@
             "change_percent": 1.01,
             "osc": 0.1186,
             "osc_prev": 0.1111,
-            "today_volume": 38008,
+            "today_volume": 38000,
             "prev_volume": 13000,
             "volume_ratio": 2.92
         },
@@ -895,7 +881,7 @@
             "change_percent": 8.9,
             "osc": -0.2578,
             "osc_prev": -0.4625,
-            "today_volume": 152313,
+            "today_volume": 152000,
             "prev_volume": 90000,
             "volume_ratio": 1.69
         },
@@ -909,9 +895,9 @@
             "change_percent": 4.71,
             "osc": 0.0907,
             "osc_prev": 0.049,
-            "today_volume": 103702,
+            "today_volume": 101105,
             "prev_volume": 32001,
-            "volume_ratio": 3.24
+            "volume_ratio": 3.16
         },
         {
             "code": "6516",
@@ -923,9 +909,9 @@
             "change_percent": 5.74,
             "osc": 1.2011,
             "osc_prev": 0.8767,
-            "today_volume": 740055,
+            "today_volume": 729223,
             "prev_volume": 226000,
-            "volume_ratio": 3.27
+            "volume_ratio": 3.23
         },
         {
             "code": "6523",
@@ -937,9 +923,9 @@
             "change_percent": 0.72,
             "osc": 0.2862,
             "osc_prev": 0.2426,
-            "today_volume": 19345,
+            "today_volume": 18000,
             "prev_volume": 3000,
-            "volume_ratio": 6.45
+            "volume_ratio": 6.0
         },
         {
             "code": "6588",
@@ -951,9 +937,9 @@
             "change_percent": 6.35,
             "osc": 3.2532,
             "osc_prev": 2.8223,
-            "today_volume": 8600114,
+            "today_volume": 8560932,
             "prev_volume": 1323086,
-            "volume_ratio": 6.5
+            "volume_ratio": 6.47
         },
         {
             "code": "6590",
@@ -965,9 +951,9 @@
             "change_percent": 9.85,
             "osc": 2.8146,
             "osc_prev": 1.6666,
-            "today_volume": 493574,
+            "today_volume": 467668,
             "prev_volume": 261040,
-            "volume_ratio": 1.89
+            "volume_ratio": 1.79
         },
         {
             "code": "6613",
@@ -979,9 +965,9 @@
             "change_percent": 0.22,
             "osc": 1.7852,
             "osc_prev": 1.7154,
-            "today_volume": 109883,
+            "today_volume": 107000,
             "prev_volume": 43010,
-            "volume_ratio": 2.55
+            "volume_ratio": 2.49
         },
         {
             "code": "6641",
@@ -1007,9 +993,9 @@
             "change_percent": 2.98,
             "osc": -0.0293,
             "osc_prev": -0.6291,
-            "today_volume": 690461,
+            "today_volume": 672577,
             "prev_volume": 68473,
-            "volume_ratio": 10.08
+            "volume_ratio": 9.82
         },
         {
             "code": "6680",
@@ -1021,7 +1007,7 @@
             "change_percent": 3.29,
             "osc": -0.1811,
             "osc_prev": -0.3246,
-            "today_volume": 8002,
+            "today_volume": 8000,
             "prev_volume": 2000,
             "volume_ratio": 4.0
         },
@@ -1035,9 +1021,9 @@
             "change_percent": 9.9,
             "osc": 2.143,
             "osc_prev": 1.9231,
-            "today_volume": 1275266,
+            "today_volume": 1266380,
             "prev_volume": 804005,
-            "volume_ratio": 1.59
+            "volume_ratio": 1.58
         },
         {
             "code": "6884",
@@ -1049,9 +1035,9 @@
             "change_percent": 9.95,
             "osc": 1.158,
             "osc_prev": 0.8754,
-            "today_volume": 1447900,
+            "today_volume": 1437011,
             "prev_volume": 679006,
-            "volume_ratio": 2.13
+            "volume_ratio": 2.12
         },
         {
             "code": "6903",
@@ -1063,9 +1049,9 @@
             "change_percent": 0.43,
             "osc": 3.414,
             "osc_prev": 3.2152,
-            "today_volume": 133029,
+            "today_volume": 129080,
             "prev_volume": 49000,
-            "volume_ratio": 2.71
+            "volume_ratio": 2.63
         },
         {
             "code": "6918",
@@ -1077,9 +1063,9 @@
             "change_percent": 0.39,
             "osc": -0.0222,
             "osc_prev": -0.0333,
-            "today_volume": 40602,
+            "today_volume": 40000,
             "prev_volume": 17000,
-            "volume_ratio": 2.39
+            "volume_ratio": 2.35
         },
         {
             "code": "6931",
@@ -1091,9 +1077,9 @@
             "change_percent": 2.73,
             "osc": 0.123,
             "osc_prev": 0.0431,
-            "today_volume": 32119,
+            "today_volume": 32000,
             "prev_volume": 7000,
-            "volume_ratio": 4.59
+            "volume_ratio": 4.57
         },
         {
             "code": "7767",
@@ -1105,9 +1091,9 @@
             "change_percent": 9.57,
             "osc": 0.3934,
             "osc_prev": -0.2754,
-            "today_volume": 5908437,
+            "today_volume": 5883608,
             "prev_volume": 3480003,
-            "volume_ratio": 1.7
+            "volume_ratio": 1.69
         },
         {
             "code": "7786",
@@ -1119,9 +1105,9 @@
             "change_percent": 4.76,
             "osc": 2.3411,
             "osc_prev": 2.2332,
-            "today_volume": 155507,
+            "today_volume": 152020,
             "prev_volume": 63000,
-            "volume_ratio": 2.47
+            "volume_ratio": 2.41
         },
         {
             "code": "8272",
@@ -1133,9 +1119,9 @@
             "change_percent": 7.58,
             "osc": 10.1807,
             "osc_prev": 9.3196,
-            "today_volume": 1098617,
+            "today_volume": 1047724,
             "prev_volume": 678256,
-            "volume_ratio": 1.62
+            "volume_ratio": 1.54
         },
         {
             "code": "8284",
@@ -1147,9 +1133,9 @@
             "change_percent": 3.11,
             "osc": 0.3679,
             "osc_prev": 0.2281,
-            "today_volume": 100939,
+            "today_volume": 99057,
             "prev_volume": 36000,
-            "volume_ratio": 2.8
+            "volume_ratio": 2.75
         },
         {
             "code": "8349",
@@ -1161,7 +1147,7 @@
             "change_percent": 0.93,
             "osc": -0.0212,
             "osc_prev": -0.0565,
-            "today_volume": 106448,
+            "today_volume": 106637,
             "prev_volume": 64075,
             "volume_ratio": 1.66
         },
@@ -1175,9 +1161,9 @@
             "change_percent": 2.48,
             "osc": 0.0737,
             "osc_prev": -0.0052,
-            "today_volume": 265997,
+            "today_volume": 265009,
             "prev_volume": 45003,
-            "volume_ratio": 5.91
+            "volume_ratio": 5.89
         },
         {
             "code": "8444",
@@ -1189,7 +1175,7 @@
             "change_percent": 10.0,
             "osc": -0.0113,
             "osc_prev": -0.029,
-            "today_volume": 166001,
+            "today_volume": 166000,
             "prev_volume": 3503,
             "volume_ratio": 47.39
         },
@@ -1203,7 +1189,7 @@
             "change_percent": 4.05,
             "osc": 1.0048,
             "osc_prev": 0.3257,
-            "today_volume": 677237,
+            "today_volume": 676124,
             "prev_volume": 422016,
             "volume_ratio": 1.6
         },
@@ -1217,7 +1203,7 @@
             "change_percent": 2.59,
             "osc": -0.1661,
             "osc_prev": -0.2608,
-            "today_volume": 6812683,
+            "today_volume": 6794615,
             "prev_volume": 3565271,
             "volume_ratio": 1.91
         },
@@ -1231,9 +1217,9 @@
             "change_percent": 1.01,
             "osc": 0.0197,
             "osc_prev": 0.0123,
-            "today_volume": 40473,
+            "today_volume": 40000,
             "prev_volume": 4000,
-            "volume_ratio": 10.12
+            "volume_ratio": 10.0
         }
     ]
 }
